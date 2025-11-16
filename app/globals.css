@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 8px;
+}
+
+.card {
+  @apply rounded-lg border bg-white p-4 shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 disabled:opacity-50;
+}
+
+.input {
+  @apply w-full rounded-md border px-3 py-2;
+}
+
+.label {
+  @apply mb-1 block text-sm font-medium;
+}

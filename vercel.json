@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "name": "agentic-bab5f032",
+  "builds": [{ "src": "package.json", "use": "@vercel/next" }]
+}
